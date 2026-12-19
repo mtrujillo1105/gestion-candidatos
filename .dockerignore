@@ -1,0 +1,26 @@
+.git
+.gitignore
+.gitattributes
+.editorconfig
+.env
+.env.*
+!.env.example
+nul
+node_modules
+vendor
+tests
+README.md
+docker-compose.yml
+Dockerfile
+.dockerignore
+
+public/storage
+public/hot
+
+# Los CVs (datos personales) se montan como volumen, no se incluyen en la imagen
+storage/app/public/*
+storage/logs/*
+storage/framework/cache/*
+storage/framework/sessions/*
+storage/framework/views/*
+bootstrap/cache/*.php
