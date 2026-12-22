@@ -116,6 +116,7 @@ class DatabaseSeeder extends Seeder
             EmmanuelCarneroSeeder::class,
             DiegoRubioSeeder::class,
             ElizabethQuispeSeeder::class,
+            AlejandroCruzSeeder::class,
             TrabajoSeeder::class,
             TrabajoCandidatosSeeder::class,
         ]);
